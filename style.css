@@ -1,0 +1,49 @@
+body {
+    background-color: blue;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+#onboarding, #qna, #result {
+    font-weight: 600;
+    font-style: normal;
+    margin-top: 50px;
+    text-align: center;
+}
+
+#math-expr {
+    font-size: 40px;
+    text-align: center;
+}
+
+#answer-container {
+    display: flex;
+}
+
+#start-button {
+    background-color: orange;
+    border: 3px solid yellow;
+    border-radius: 5px;
+    font-size: large;
+    font-weight: 600;
+    color: black;
+    padding: 8px;
+}
+
+#start-button:hover {
+    background-color: darkorange;
+    border: 3px solid rgb(220, 220, 0);
+}
+
+.answer {
+    background-color: aqua;
+    font-size: 30px;
+    color: black;
+    border: 3px solid black;
+    border-radius: 10px;
+    width: 75px;
+    text-align: center;
+    margin-right: 5px;
+}
